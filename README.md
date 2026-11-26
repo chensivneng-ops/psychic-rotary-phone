@@ -77,7 +77,6 @@ const RawAccountDataResult = tuple([string(), literal('base64')]);
 const BufferFromRawAccountData = coerce(
   instance(Buffer),
   RawAccountDataResult,
-  value => Buffer.from(value[0], 'base64'),
-);
+  {value => Buffer.from(value[0], 'base64'),
+);basic=>contacting-n/flow'} 
 
-/**
